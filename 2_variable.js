@@ -26,8 +26,8 @@ rel();
 console.log(pop);
 
 var browser = "chrome";
-var browser = "firefox";  //reinitialisation
-browser = "edge";  //redeclaration
+var browser = "firefox";  //redeclaration 
+browser = "edge";  //reinitialisation
 console.log(browser);
 
 var g; //undefined
@@ -70,5 +70,5 @@ const mg = "hey naveen";
 console.log(mg);
 
 const days = 7;
-days = 10;
+//days = 10;
 console.log(100 * days);
